@@ -14,7 +14,7 @@ function BlogList({ onSelectBlog }) {
     const fetchBlogs = async () => {
         try {
             const response = await fetch(
-                'http://localhost:5000/api/posts'
+                'https://blogsphere-api-jri3.onrender.com/api/posts'
             );
 
             const data = await response.json();

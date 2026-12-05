@@ -1,7 +1,7 @@
 
 import React, { useEffect, useState, useCallback } from 'react';
 
-const API_URL = 'http://localhost:5000/api';
+const API_URL = 'https://blogsphere-api-jri3.onrender.com/api';
 
 function BlogDetails({ postId, onBack }) {
     const [post, setPost] = useState(null);

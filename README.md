@@ -129,7 +129,7 @@ npm run dev
 
 Backend runs at:
 
-`http://localhost:5000`
+`https://blogsphere-api-jri3.onrender.com`
 
 ### 4. Frontend Setup
 
